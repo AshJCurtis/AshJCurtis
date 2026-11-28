@@ -4,7 +4,9 @@
 
 I've spent 16 years doing content across charity, education, local government, and sport, at big organisations like Parkinson's UK, Macmillan Cancer Support and Chichester College Group (CCG). And little ones too! 
 
-I work on content strategy, content design and governance. But I love training writers and editors, and helping teams build good habits. Say hello on [LinkedIn](https://www.linkedin.com/in/ashleycurtis/) or catch my band on [Instagram](https://www.instagram.com/wooedband).
+I work on content strategy, content design and governance. But I love training writers and editors, and helping teams build good habits. [Read my portfolio](https://ashjcurtis.github.io) to learn more about me and my work so far.
+
+Or just say hello on [LinkedIn](https://www.linkedin.com/in/ashleycurtis/) or catch my band on [Instagram](https://www.instagram.com/wooedband).
 
 ---
 
