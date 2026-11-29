@@ -11,7 +11,8 @@ Or just say hello on [LinkedIn](https://www.linkedin.com/in/ashleycurtis/) or ca
 ---
 
 ### Currently
-- Thinking about incremental updates to my webpage audit scorecard
+- Making minor updates to my webpage audit scorecard
+- Thinking about a new project that involves content strategy and food. Yum.
 - Making noise with my band, **WOOED**
 - Collecting vinyl. Latest purchase: Roni Size / Reprazent - Brown Paper Bag 12"
 
