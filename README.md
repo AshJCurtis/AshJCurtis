@@ -11,8 +11,7 @@ Or just say hello on [LinkedIn](https://www.linkedin.com/in/ashleycurtis/) or ca
 ---
 
 ### Currently
-- Making minor updates to my webpage audit scorecard
-- Thinking about a new project that involves content strategy and food. Yum.
+- Thinking about any additions to my portfolio
 - Making noise with my band, **WOOED**
 - Collecting vinyl. Latest purchase: Dance Gavin Dance - Downtown Battle Mountain
 
